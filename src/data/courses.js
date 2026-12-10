@@ -1,0 +1,1 @@
+export const COURSES = ['Carnatic Classical', 'Sugama Sangeetha', 'Bhakthi Geethe']
